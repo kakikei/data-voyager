@@ -51,7 +51,7 @@ $ docker compose version
 $ docker compose build
 
 # 2. サンプルを実行（簡単な方法）
-$ ssh pandas      # Pandasの基本例
+$ ./run.sh pandas      # Pandasの基本例
 $ ./run.sh folium      # Foliumの基本例
 $ ./run.sh integration # 統合例
 $ ./run.sh all         # すべて実行
