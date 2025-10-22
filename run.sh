@@ -28,31 +28,31 @@ fi
 case "$1" in
     pandas)
         echo -e "${GREEN}Pandasの基本例を実行します...${NC}"
-        docker-compose run --rm data-voyager python src/pandas_examples.py
+        docker compose run --rm data-voyager python src/pandas_examples.py
         ;;
     folium)
         echo -e "${GREEN}Foliumの基本例を実行します...${NC}"
-        docker-compose run --rm data-voyager python src/folium_examples.py
+        docker compose run --rm data-voyager python src/folium_examples.py
         ;;
     integration)
         echo -e "${GREEN}統合例を実行します...${NC}"
-        docker-compose run --rm data-voyager python src/integration_examples.py
+        docker compose run --rm data-voyager python src/integration_examples.py
         ;;
     all)
         echo -e "${GREEN}すべての例を順番に実行します...${NC}"
         echo ""
         echo -e "${BLUE}[1/3] Pandasの例${NC}"
-        docker-compose run --rm data-voyager python src/pandas_examples.py
+        docker compose run --rm data-voyager python src/pandas_examples.py
         echo ""
         echo -e "${BLUE}[2/3] Foliumの例${NC}"
-        docker-compose run --rm data-voyager python src/folium_examples.py
+        docker compose run --rm data-voyager python src/folium_examples.py
         echo ""
         echo -e "${BLUE}[3/3] 統合例${NC}"
-        docker-compose run --rm data-voyager python src/integration_examples.py
+        docker compose run --rm data-voyager python src/integration_examples.py
         ;;
     bash)
         echo -e "${GREEN}コンテナのbashに入ります...${NC}"
-        docker-compose run --rm data-voyager /bin/bash
+        docker compose run --rm data-voyager /bin/bash
         ;;
     *)
         echo -e "${YELLOW}エラー: 不明なコマンド '$1'${NC}"
