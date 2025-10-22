@@ -1,0 +1,15 @@
+services:
+  data-voyager:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: data-voyager
+    volumes:
+      # ホストのdataディレクトリをコンテナにマウント（生成された地図を確認できるように）
+      - ./data:/app/data
+      # ソースコードもマウント（開発時に便利）
+      - ./src:/app/src
+    stdin_open: true
+    tty: true
+    working_dir: /app
+    command: /bin/bash
